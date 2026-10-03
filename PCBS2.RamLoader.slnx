@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Projektmappenelemente/" />
+  <Project Path="PCBS2.RamLoader/PCBS2.RamLoader.vcxproj" Id="b488e413-15bd-4553-8dd3-2b3a2e6d3f08" />
+</Solution>

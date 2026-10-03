@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{29C4864C-66E5-580A-B094-1501D78165F4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Config">
+      <UniqueIdentifier>{AF222753-C107-5B1E-9ACD-1AC52F2FEF48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="IL2CPP">
+      <UniqueIdentifier>{1BDEAAD9-47E7-5D2F-AE70-467D50FA6C73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Features">
+      <UniqueIdentifier>{BD975583-9658-5C84-8161-208CBA1A06B9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XPL">
+      <UniqueIdentifier>{FDA0F9BD-B578-591A-AE53-F0928CBB3C08}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{2c373176-e532-415f-90b9-a4ff5298eedc}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Config.h">
+      <Filter>Config</Filter>
+    </ClInclude>
+    <ClInclude Include="Paths.h">
+      <Filter>Config</Filter>
+    </ClInclude>
+    <ClInclude Include="Log.h">
+      <Filter>Config</Filter>
+    </ClInclude>
+    <ClInclude Include="Util.h">
+      <Filter>Config</Filter>
+    </ClInclude>
+    <ClInclude Include="Il2Cpp.h">
+      <Filter>IL2CPP</Filter>
+    </ClInclude>
+    <ClInclude Include="RamTypeRegistry.h">
+      <Filter>IL2CPP</Filter>
+    </ClInclude>
+    <ClInclude Include="PartDataHooks.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="TypeNameHooks.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="BiosHooks.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="RamWizzHook.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="Diagnostics.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="Hook.h">
+      <Filter>XPL</Filter>
+    </ClInclude>
+    <ClInclude Include="xpl_api.h">
+      <Filter>XPL</Filter>
+    </ClInclude>
+    <ClInclude Include="version.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Il2CppLayout.h">
+      <Filter>IL2CPP</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="XplExports.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Config.cpp">
+      <Filter>Config</Filter>
+    </ClCompile>
+    <ClCompile Include="Paths.cpp">
+      <Filter>Config</Filter>
+    </ClCompile>
+    <ClCompile Include="Log.cpp">
+      <Filter>Config</Filter>
+    </ClCompile>
+    <ClCompile Include="Util.cpp">
+      <Filter>Config</Filter>
+    </ClCompile>
+    <ClCompile Include="Il2Cpp.cpp">
+      <Filter>IL2CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="RamTypeRegistry.cpp">
+      <Filter>IL2CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="PartDataHooks.cpp">
+      <Filter>Features</Filter>
+    </ClCompile>
+    <ClCompile Include="TypeNameHooks.cpp">
+      <Filter>Features</Filter>
+    </ClCompile>
+    <ClCompile Include="BiosHooks.cpp">
+      <Filter>Features</Filter>
+    </ClCompile>
+    <ClCompile Include="RamWizzHook.cpp">
+      <Filter>Features</Filter>
+    </ClCompile>
+    <ClCompile Include="Diagnostics.cpp">
+      <Filter>Features</Filter>
+    </ClCompile>
+    <ClCompile Include="Hook.cpp">
+      <Filter>XPL</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="version.rc">
+      <Filter>Resources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
